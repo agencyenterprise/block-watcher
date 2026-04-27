@@ -18,9 +18,9 @@
     "express": "^4.17.3",
     "node-fetch": "^3.2.3",
     "socket.io": "^4.4.1",
-    "web3": "^1.7.1"
+    "web3": "^1.10.4"
   },
   "devDependencies": {
-    "nodemon": "^2.0.15"
+    "nodemon": "^2.0.22"
   }
 }
